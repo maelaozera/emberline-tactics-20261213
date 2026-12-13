@@ -1,0 +1,34 @@
+/* Emberline Tactics page shell: the game itself is one 1280x480 canvas, centred and
+   scaled to fit the window while keeping its aspect ratio. No external fonts or images. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #120b1c;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse 70% 90% at 50% 110%, rgba(255, 120, 40, 0.16), transparent 60%),
+    linear-gradient(180deg, #1a1226 0%, #120b1c 100%);
+}
+
+#game {
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(232, 182, 76, 0.35);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
